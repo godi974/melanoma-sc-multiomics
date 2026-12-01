@@ -1,0 +1,15 @@
+name: melanoma
+channels:
+  - conda-forge
+  - bioconda
+  - r
+  - loopbio
+  - defaults
+dependencies:
+  - anndata
+  - jupyterlab
+  - leidenalg
+  - python-igraph
+  - python=3.11
+  - scanpy
+prefix: /opt/anaconda3/envs/melanoma
